@@ -1,0 +1,16 @@
+# Audio files (large binaries)
+*.mp3
+*.wav
+*.m4a
+*.flac
+*.ogg
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Secrets
+.env
